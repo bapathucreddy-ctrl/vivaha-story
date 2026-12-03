@@ -1,0 +1,12 @@
+.artistnow-mascot{position:fixed;left:0;bottom:env(safe-area-inset-bottom,0px);z-index:45;display:block;width:68px;aspect-ratio:3/5;text-decoration:none;outline-offset:5px;-webkit-tap-highlight-color:transparent}
+.artistnow-mascot-sprite{position:absolute;inset:0;display:block;background-image:url('/brand/artistnow-mascots.png');background-repeat:no-repeat;background-size:500% 100%;background-position:var(--artist-frame,0%) 50%;transform-origin:50% 100%;filter:drop-shadow(0 2px 2px #35372e18);pointer-events:none}
+.artistnow-mascot.is-jumping .artistnow-mascot-sprite{animation:artistnow-hop .66s ease-in-out both}
+.artistnow-mascot[data-character=Clicko] .artistnow-mascot-sprite{background-image:url('/brand/clicko-shooting.png');background-size:contain;background-position:50% 100%}
+.artistnow-mascot.is-peeking .artistnow-mascot-sprite{animation:artistnow-peek 2.6s ease-in-out both;transform-origin:0 100%}
+.artistnow-mascot-label{position:absolute;left:calc(100% + 8px);bottom:8px;padding:7px 10px;border:1px solid #777e5e30;border-radius:14px;background:#f4f1ebee;color:#586447;white-space:nowrap;font:10px/1.4 'DM Sans',Arial,sans-serif;opacity:0;transform:translateX(-4px);transition:opacity .2s,transform .2s;pointer-events:none}
+.artistnow-mascot:hover .artistnow-mascot-label,.artistnow-mascot:focus-visible .artistnow-mascot-label{opacity:1;transform:none}
+.artistnow-mascot:focus-visible{outline:2px solid #747c60;border-radius:8px}
+@keyframes artistnow-hop{0%,100%{transform:translateY(0) scale(1)}18%{transform:translateY(1px) scale(1.04,.96)}43%{transform:translateY(-10px) scale(.98,1.02)}70%{transform:translateY(0) scale(1.04,.96)}85%{transform:translateY(-2px) scale(1)}}
+@keyframes artistnow-peek{0%,100%{transform:translateX(0) rotate(0deg)}16%,23%{transform:translateX(-90%) rotate(0deg)}40%,65%{transform:translateX(-38%) rotate(18deg)}78%{transform:translateX(-46%) rotate(12deg)}90%{transform:translateX(0) rotate(-3deg)}}
+@media(max-width:700px){.artistnow-mascot{width:56px}.preface-footer .chapter{padding-left:44px}}
+@media(prefers-reduced-motion:reduce){.artistnow-mascot-sprite,.artistnow-mascot-label{animation:none!important;transition:none}}

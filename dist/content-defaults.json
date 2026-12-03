@@ -1,0 +1,1278 @@
+{
+  "schemaVersion": 1,
+  "albums": [
+    {
+      "id": "niharika",
+      "title": "Niharika & Prudhvi",
+      "category": "weddings",
+      "label": "Wedding story",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/030-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-1",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/039-1600.jpg",
+          "alt": "Niharika & Prudhvi",
+          "position": "center 35%",
+          "albumId": "niharika",
+          "caption": ""
+        },
+        {
+          "id": "photo-2",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/037-1600.jpg",
+          "alt": "Niharika & Prudhvi",
+          "position": "center 35%",
+          "albumId": "niharika",
+          "caption": ""
+        },
+        {
+          "id": "photo-3",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/038-1600.jpg",
+          "alt": "Niharika & Prudhvi",
+          "position": "center 35%",
+          "albumId": "niharika",
+          "caption": ""
+        },
+        {
+          "id": "photo-4",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/040-1600.jpg",
+          "alt": "Niharika & Prudhvi",
+          "position": "center 35%",
+          "albumId": "niharika",
+          "caption": ""
+        },
+        {
+          "id": "photo-5",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/041-1600.jpg",
+          "alt": "Niharika & Prudhvi",
+          "position": "center 35%",
+          "albumId": "niharika",
+          "caption": ""
+        },
+        {
+          "id": "photo-6",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/042-1600.jpg",
+          "alt": "Niharika & Prudhvi",
+          "position": "center 35%",
+          "albumId": "niharika",
+          "caption": ""
+        },
+        {
+          "id": "photo-7",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/043-1600.jpg",
+          "alt": "Niharika & Prudhvi",
+          "position": "center 35%",
+          "albumId": "niharika",
+          "caption": ""
+        }
+      ],
+      "alt": "Niharika in traditional bridal attire, photographed in warm window light"
+    },
+    {
+      "id": "kusum",
+      "title": "Kusum",
+      "category": "weddings",
+      "label": "Bridal portrait",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/013-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-8",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/013-1600.jpg",
+          "alt": "Kusum",
+          "position": "center 35%",
+          "albumId": "kusum",
+          "caption": ""
+        }
+      ],
+      "alt": "A bride in an emerald green lehenga against a warm, textured backdrop"
+    },
+    {
+      "id": "harika",
+      "title": "Harika & Tharun",
+      "category": "weddings",
+      "label": "Wedding story",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/029-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-9",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/029-1600.jpg",
+          "alt": "Harika & Tharun",
+          "position": "center 35%",
+          "albumId": "harika",
+          "caption": ""
+        }
+      ],
+      "alt": "A couple leaning close together in a quiet moment"
+    },
+    {
+      "id": "varshini",
+      "title": "Varshini & Suhas",
+      "category": "weddings",
+      "label": "Wedding story",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/018-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-10",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/018-1600.jpg",
+          "alt": "Varshini & Suhas",
+          "position": "center 35%",
+          "albumId": "varshini",
+          "caption": ""
+        }
+      ],
+      "alt": "An intimate black and white bridal portrait"
+    },
+    {
+      "id": "bhargav",
+      "title": "Bhargav & Sindhu",
+      "category": "weddings",
+      "label": "Together",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/019-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-11",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/019-1600.jpg",
+          "alt": "Bhargav & Sindhu",
+          "position": "center 35%",
+          "albumId": "bhargav",
+          "caption": ""
+        }
+      ],
+      "alt": "A couple walking hand in hand with a red umbrella"
+    },
+    {
+      "id": "rakesh",
+      "title": "Rakesh & Rajitha",
+      "category": "weddings",
+      "label": "Wedding story",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/016-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-12",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/016-1600.jpg",
+          "alt": "Rakesh & Rajitha",
+          "position": "center 35%",
+          "albumId": "rakesh",
+          "caption": ""
+        }
+      ],
+      "alt": "A bride in a dramatic portrait against a dark background"
+    },
+    {
+      "id": "sirihanmanth",
+      "title": "Siri Hanmanth",
+      "category": "fashion",
+      "label": "Fashion & portraits",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/033-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-13",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/044-1600.jpg",
+          "alt": "Siri Hanmanth",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": ""
+        },
+        {
+          "id": "photo-14",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/045-1600.jpg",
+          "alt": "Siri Hanmanth",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": ""
+        },
+        {
+          "id": "photo-15",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/046-1600.jpg",
+          "alt": "Siri Hanmanth",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": ""
+        },
+        {
+          "id": "photo-16",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/047-1600.jpg",
+          "alt": "Siri Hanmanth",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": ""
+        },
+        {
+          "id": "photo-17",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/048-1600.jpg",
+          "alt": "Siri Hanmanth",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": ""
+        },
+        {
+          "id": "photo-18",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/053-1600.jpg",
+          "alt": "Siri Hanmanth",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": ""
+        },
+        {
+          "id": "photo-19",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/054-1600.jpg",
+          "alt": "Siri Hanmanth",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": ""
+        },
+        {
+          "id": "photo-20",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/055-1600.jpg",
+          "alt": "Siri Hanmanth",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": ""
+        },
+        {
+          "id": "photo-21",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/056-1600.jpg",
+          "alt": "Siri Hanmanth",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": ""
+        },
+        {
+          "id": "photo-22",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/057-1600.jpg",
+          "alt": "Siri Hanmanth",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": ""
+        },
+        {
+          "id": "photo-23",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/058-1600.jpg",
+          "alt": "Siri Hanmanth",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": ""
+        },
+        {
+          "id": "photo-24",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/059-1600.jpg",
+          "alt": "Siri Hanmanth",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": ""
+        }
+      ],
+      "alt": "Fashion portrait of Siri Hanmanth in black with a purple backdrop"
+    },
+    {
+      "id": "vishnupriya",
+      "title": "Vishnupriya Bhimeneni",
+      "category": "fashion",
+      "label": "Fashion & portraits",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/022-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-25",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/049-1600.jpg",
+          "alt": "Vishnupriya Bhimeneni",
+          "position": "center 35%",
+          "albumId": "vishnupriya",
+          "caption": ""
+        },
+        {
+          "id": "photo-26",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/050-1600.jpg",
+          "alt": "Vishnupriya Bhimeneni",
+          "position": "center 35%",
+          "albumId": "vishnupriya",
+          "caption": ""
+        },
+        {
+          "id": "photo-27",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/051-1600.jpg",
+          "alt": "Vishnupriya Bhimeneni",
+          "position": "center 35%",
+          "albumId": "vishnupriya",
+          "caption": ""
+        },
+        {
+          "id": "photo-28",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/052-1600.jpg",
+          "alt": "Vishnupriya Bhimeneni",
+          "position": "center 35%",
+          "albumId": "vishnupriya",
+          "caption": ""
+        }
+      ],
+      "alt": "A fashion portrait in expressive violet and red lighting"
+    },
+    {
+      "id": "anasuya",
+      "title": "Anasuya",
+      "category": "fashion",
+      "label": "Fashion & portraits",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/036-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-29",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/036-1600.jpg",
+          "alt": "Anasuya",
+          "position": "center 35%",
+          "albumId": "anasuya",
+          "caption": ""
+        }
+      ],
+      "alt": "Anasuya in a fashion portrait against a warm yellow background"
+    },
+    {
+      "id": "sreemukhi",
+      "title": "Sreemukhi",
+      "category": "fashion",
+      "label": "Fashion & portraits",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/032-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-30",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/032-1600.jpg",
+          "alt": "Sreemukhi",
+          "position": "center 35%",
+          "albumId": "sreemukhi",
+          "caption": ""
+        },
+        {
+          "id": "photo-31",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/031-1600.jpg",
+          "alt": "Sreemukhi",
+          "position": "center 35%",
+          "albumId": "sreemukhi",
+          "caption": ""
+        },
+        {
+          "id": "photo-32",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/027-1600.jpg",
+          "alt": "Sreemukhi",
+          "position": "center 35%",
+          "albumId": "sreemukhi",
+          "caption": ""
+        },
+        {
+          "id": "photo-33",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/028-1600.jpg",
+          "alt": "Sreemukhi",
+          "position": "center 35%",
+          "albumId": "sreemukhi",
+          "caption": ""
+        },
+        {
+          "id": "photo-34",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/020-1600.jpg",
+          "alt": "Sreemukhi",
+          "position": "center 35%",
+          "albumId": "sreemukhi",
+          "caption": ""
+        },
+        {
+          "id": "photo-35",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/034-1600.jpg",
+          "alt": "Sreemukhi",
+          "position": "center 35%",
+          "albumId": "sreemukhi",
+          "caption": ""
+        },
+        {
+          "id": "photo-36",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/035-1600.jpg",
+          "alt": "Sreemukhi",
+          "position": "center 35%",
+          "albumId": "sreemukhi",
+          "caption": ""
+        }
+      ],
+      "alt": "Sreemukhi in a vintage-inspired portrait with a black veil"
+    },
+    {
+      "id": "anupama",
+      "title": "Anupama Parmeswaran",
+      "category": "fashion",
+      "label": "Fashion & portraits",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/006-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-37",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/006-1600.jpg",
+          "alt": "Anupama Parmeswaran",
+          "position": "center 35%",
+          "albumId": "anupama",
+          "caption": ""
+        }
+      ],
+      "alt": "Anupama Parmeswaran in a yellow sari against a grey studio backdrop"
+    },
+    {
+      "id": "vyshnavi",
+      "title": "Vyshnavi & Sai Kumar",
+      "category": "weddings",
+      "label": "Wedding details",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/023-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-38",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/023-1600.jpg",
+          "alt": "Vyshnavi & Sai Kumar",
+          "position": "center 35%",
+          "albumId": "vyshnavi",
+          "caption": ""
+        }
+      ],
+      "alt": "Wedding rings photographed in warm light"
+    },
+    {
+      "id": "sadhya",
+      "title": "Sadhya Anwar",
+      "category": "fashion",
+      "label": "Fashion & portraits",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/012-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-39",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/012-1600.jpg",
+          "alt": "Sadhya Anwar",
+          "position": "center 35%",
+          "albumId": "sadhya",
+          "caption": ""
+        }
+      ],
+      "alt": "A traditional portrait featuring a pink sari and ornate jewellery"
+    },
+    {
+      "id": "bhanu",
+      "title": "Bhanu Shree",
+      "category": "fashion",
+      "label": "Fashion & portraits",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/026-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-40",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/026-1600.jpg",
+          "alt": "Bhanu Shree",
+          "position": "center 35%",
+          "albumId": "bhanu",
+          "caption": ""
+        }
+      ],
+      "alt": "Bhanu Shree in a warm fashion portrait wearing yellow"
+    },
+    {
+      "id": "rishan",
+      "title": "Rishan’s first birthday",
+      "category": "celebrations",
+      "label": "Celebrations",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/024-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-41",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/024-1600.jpg",
+          "alt": "Rishan’s first birthday",
+          "position": "center 35%",
+          "albumId": "rishan",
+          "caption": ""
+        }
+      ],
+      "alt": "Black and white portrait of a young child"
+    },
+    {
+      "id": "vibha",
+      "title": "Vibha portraits",
+      "category": "celebrations",
+      "label": "Childhood portraits",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/017-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-42",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/017-1600.jpg",
+          "alt": "Vibha portraits",
+          "position": "center 35%",
+          "albumId": "vibha",
+          "caption": ""
+        }
+      ],
+      "alt": "A child in a red outfit sitting outdoors"
+    },
+    {
+      "id": "jewellery",
+      "title": "A closer look",
+      "category": "products",
+      "label": "Jewellery & details",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/025-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-43",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/025-1600.jpg",
+          "alt": "A closer look",
+          "position": "center 35%",
+          "albumId": "jewellery",
+          "caption": ""
+        }
+      ],
+      "alt": "Gold jewellery photographed against a dark background"
+    },
+    {
+      "id": "anuhya",
+      "title": "Anuhya",
+      "category": "fashion",
+      "label": "Fashion & portraits",
+      "cover": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/002-1600.jpg",
+      "photos": [
+        {
+          "id": "photo-44",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/002-1600.jpg",
+          "alt": "Anuhya",
+          "position": "center 35%",
+          "albumId": "anuhya",
+          "caption": ""
+        }
+      ],
+      "alt": "Anuhya in a pink silk sari in a studio portrait"
+    }
+  ],
+  "sections": [
+    {
+      "id": "weddings-opening",
+      "name": "Wedding entrance",
+      "category": "weddings",
+      "layout": "opening",
+      "description": "Album covers in the opening curved gallery.",
+      "photos": [
+        {
+          "id": "photo-45",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/039-1600.jpg",
+          "alt": "Niharika in traditional bridal attire, photographed in warm window light",
+          "position": "center 35%",
+          "albumId": "niharika",
+          "caption": "Niharika & Prudhvi"
+        },
+        {
+          "id": "photo-46",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/013-1600.jpg",
+          "alt": "A bride in an emerald green lehenga against a warm, textured backdrop",
+          "position": "center 35%",
+          "albumId": "kusum",
+          "caption": "Kusum"
+        },
+        {
+          "id": "photo-47",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/029-1600.jpg",
+          "alt": "A couple leaning close together in a quiet moment",
+          "position": "center 35%",
+          "albumId": "harika",
+          "caption": "Harika & Tharun"
+        },
+        {
+          "id": "photo-48",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/018-1600.jpg",
+          "alt": "An intimate black and white bridal portrait",
+          "position": "center 35%",
+          "albumId": "varshini",
+          "caption": "Varshini & Suhas"
+        },
+        {
+          "id": "photo-49",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/019-1600.jpg",
+          "alt": "A couple walking hand in hand with a red umbrella",
+          "position": "center 35%",
+          "albumId": "bhargav",
+          "caption": "Bhargav & Sindhu"
+        },
+        {
+          "id": "photo-50",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/016-1600.jpg",
+          "alt": "A bride in a dramatic portrait against a dark background",
+          "position": "center 35%",
+          "albumId": "rakesh",
+          "caption": "Rakesh & Rajitha"
+        },
+        {
+          "id": "photo-51",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/023-1600.jpg",
+          "alt": "Wedding rings photographed in warm light",
+          "position": "center 35%",
+          "albumId": "vyshnavi",
+          "caption": "Vyshnavi & Sai Kumar"
+        }
+      ]
+    },
+    {
+      "id": "fashion-opening",
+      "name": "Fashion entrance",
+      "category": "fashion",
+      "layout": "opening",
+      "description": "Album covers in the opening curved gallery.",
+      "photos": [
+        {
+          "id": "photo-52",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/033-1600.jpg",
+          "alt": "Fashion portrait of Siri Hanmanth in black with a purple backdrop",
+          "position": "center 35%",
+          "albumId": "sirihanmanth",
+          "caption": "Siri Hanmanth"
+        },
+        {
+          "id": "photo-53",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/022-1600.jpg",
+          "alt": "A fashion portrait in expressive violet and red lighting",
+          "position": "center 35%",
+          "albumId": "vishnupriya",
+          "caption": "Vishnupriya Bhimeneni"
+        },
+        {
+          "id": "photo-54",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/036-1600.jpg",
+          "alt": "Anasuya in a fashion portrait against a warm yellow background",
+          "position": "center 35%",
+          "albumId": "anasuya",
+          "caption": "Anasuya"
+        },
+        {
+          "id": "photo-55",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/032-1600.jpg",
+          "alt": "Sreemukhi in a vintage-inspired portrait with a black veil",
+          "position": "center 35%",
+          "albumId": "sreemukhi",
+          "caption": "Sreemukhi"
+        },
+        {
+          "id": "photo-56",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/006-1600.jpg",
+          "alt": "Anupama Parmeswaran in a yellow sari against a grey studio backdrop",
+          "position": "center 35%",
+          "albumId": "anupama",
+          "caption": "Anupama Parmeswaran"
+        },
+        {
+          "id": "photo-57",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/012-1600.jpg",
+          "alt": "A traditional portrait featuring a pink sari and ornate jewellery",
+          "position": "center 35%",
+          "albumId": "sadhya",
+          "caption": "Sadhya Anwar"
+        },
+        {
+          "id": "photo-58",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/026-1600.jpg",
+          "alt": "Bhanu Shree in a warm fashion portrait wearing yellow",
+          "position": "center 35%",
+          "albumId": "bhanu",
+          "caption": "Bhanu Shree"
+        },
+        {
+          "id": "photo-59",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/002-1600.jpg",
+          "alt": "Anuhya in a pink silk sari in a studio portrait",
+          "position": "center 35%",
+          "albumId": "anuhya",
+          "caption": "Anuhya"
+        }
+      ]
+    },
+    {
+      "id": "weddings-hero",
+      "name": "Wedding photo wall",
+      "category": "weddings",
+      "layout": "matrix",
+      "description": "The changing photo grid beside the opening headline.",
+      "photos": [
+        {
+          "id": "photo-60",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/039-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 30%",
+          "caption": ""
+        },
+        {
+          "id": "photo-61",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/013-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 15%",
+          "caption": ""
+        },
+        {
+          "id": "photo-62",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/029-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 20%",
+          "caption": ""
+        },
+        {
+          "id": "photo-63",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/015-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 10%",
+          "caption": ""
+        },
+        {
+          "id": "photo-64",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/030-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 25%",
+          "caption": ""
+        },
+        {
+          "id": "photo-65",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/018-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 20%",
+          "caption": ""
+        },
+        {
+          "id": "photo-66",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/037-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 25%",
+          "caption": ""
+        },
+        {
+          "id": "photo-67",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/014-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 15%",
+          "caption": ""
+        },
+        {
+          "id": "photo-68",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/019-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 40%",
+          "caption": ""
+        },
+        {
+          "id": "photo-69",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/040-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 25%",
+          "caption": ""
+        },
+        {
+          "id": "photo-70",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/016-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 20%",
+          "caption": ""
+        },
+        {
+          "id": "photo-71",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/041-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 25%",
+          "caption": ""
+        },
+        {
+          "id": "photo-72",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/038-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 25%",
+          "caption": ""
+        },
+        {
+          "id": "photo-73",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/023-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 50%",
+          "caption": ""
+        },
+        {
+          "id": "photo-74",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/042-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 25%",
+          "caption": ""
+        },
+        {
+          "id": "photo-75",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/043-640.jpg",
+          "alt": "Wedding photograph",
+          "position": "center 25%",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "weddings-polaroids",
+      "name": "Hanging Polaroids",
+      "category": "weddings",
+      "layout": "polaroids",
+      "description": "The named prints on the curved rope. Each print opens its assigned album.",
+      "photos": [
+        {
+          "id": "photo-76",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/039-1600.jpg",
+          "alt": "Niharika in traditional bridal attire, photographed in warm window light",
+          "position": "center 35%",
+          "albumId": "niharika",
+          "caption": "Niharika & Prudhvi"
+        },
+        {
+          "id": "photo-77",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/013-1600.jpg",
+          "alt": "A bride in an emerald green lehenga against a warm, textured backdrop",
+          "position": "center 35%",
+          "albumId": "kusum",
+          "caption": "Kusum"
+        },
+        {
+          "id": "photo-78",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/029-1600.jpg",
+          "alt": "A couple leaning close together in a quiet moment",
+          "position": "center 35%",
+          "albumId": "harika",
+          "caption": "Harika & Tharun"
+        },
+        {
+          "id": "photo-79",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/018-1600.jpg",
+          "alt": "An intimate black and white bridal portrait",
+          "position": "center 35%",
+          "albumId": "varshini",
+          "caption": "Varshini & Suhas"
+        },
+        {
+          "id": "photo-80",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/019-1600.jpg",
+          "alt": "A couple walking hand in hand with a red umbrella",
+          "position": "center 35%",
+          "albumId": "bhargav",
+          "caption": "Bhargav & Sindhu"
+        },
+        {
+          "id": "photo-81",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/016-1600.jpg",
+          "alt": "A bride in a dramatic portrait against a dark background",
+          "position": "center 35%",
+          "albumId": "rakesh",
+          "caption": "Rakesh & Rajitha"
+        },
+        {
+          "id": "photo-82",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/023-1600.jpg",
+          "alt": "Wedding rings photographed in warm light",
+          "position": "center 35%",
+          "albumId": "vyshnavi",
+          "caption": "Vyshnavi & Sai Kumar"
+        }
+      ]
+    },
+    {
+      "id": "weddings-stories",
+      "name": "Wedding stories",
+      "category": "weddings",
+      "layout": "stories",
+      "description": "The compact row of wedding album covers below the films.",
+      "photos": [
+        {
+          "id": "photo-83",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/030-1600.jpg",
+          "alt": "Niharika in traditional bridal attire, photographed in warm window light",
+          "position": "center 35%",
+          "albumId": "niharika",
+          "caption": "Niharika & Prudhvi"
+        },
+        {
+          "id": "photo-84",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/013-1600.jpg",
+          "alt": "A bride in an emerald green lehenga against a warm, textured backdrop",
+          "position": "center 35%",
+          "albumId": "kusum",
+          "caption": "Kusum"
+        },
+        {
+          "id": "photo-85",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/029-1600.jpg",
+          "alt": "A couple leaning close together in a quiet moment",
+          "position": "center 35%",
+          "albumId": "harika",
+          "caption": "Harika & Tharun"
+        },
+        {
+          "id": "photo-86",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/018-1600.jpg",
+          "alt": "An intimate black and white bridal portrait",
+          "position": "center 35%",
+          "albumId": "varshini",
+          "caption": "Varshini & Suhas"
+        },
+        {
+          "id": "photo-87",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/019-1600.jpg",
+          "alt": "A couple walking hand in hand with a red umbrella",
+          "position": "center 35%",
+          "albumId": "bhargav",
+          "caption": "Bhargav & Sindhu"
+        },
+        {
+          "id": "photo-88",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/images/016-1600.jpg",
+          "alt": "A bride in a dramatic portrait against a dark background",
+          "position": "center 35%",
+          "albumId": "rakesh",
+          "caption": "Rakesh & Rajitha"
+        }
+      ]
+    },
+    {
+      "id": "fashion-hero",
+      "name": "Fashion photo wall",
+      "category": "fashion",
+      "layout": "matrix",
+      "description": "The changing fashion and portrait grid.",
+      "photos": [
+        {
+          "id": "photo-89",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-01.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 25%",
+          "caption": ""
+        },
+        {
+          "id": "photo-90",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-02.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 3%",
+          "caption": ""
+        },
+        {
+          "id": "photo-91",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-03.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 12%",
+          "caption": ""
+        },
+        {
+          "id": "photo-92",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-04.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 0%",
+          "caption": ""
+        },
+        {
+          "id": "photo-93",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-05.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 0%",
+          "caption": ""
+        },
+        {
+          "id": "photo-94",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-06.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 10%",
+          "caption": ""
+        },
+        {
+          "id": "photo-95",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-07.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 35%",
+          "caption": ""
+        },
+        {
+          "id": "photo-96",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-08.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 20%",
+          "caption": ""
+        },
+        {
+          "id": "photo-97",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-09.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 0%",
+          "caption": ""
+        },
+        {
+          "id": "photo-98",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-10.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 0%",
+          "caption": ""
+        },
+        {
+          "id": "photo-99",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-11.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 20%",
+          "caption": ""
+        },
+        {
+          "id": "photo-100",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-12.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 25%",
+          "caption": ""
+        },
+        {
+          "id": "photo-101",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-13.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 0%",
+          "caption": ""
+        },
+        {
+          "id": "photo-102",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-14.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 25%",
+          "caption": ""
+        },
+        {
+          "id": "photo-103",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-15.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 30%",
+          "caption": ""
+        },
+        {
+          "id": "photo-104",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-16.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 0%",
+          "caption": ""
+        },
+        {
+          "id": "photo-105",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-17.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 80%",
+          "caption": ""
+        },
+        {
+          "id": "photo-106",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-18.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 0%",
+          "caption": ""
+        },
+        {
+          "id": "photo-107",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-19.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 5%",
+          "caption": ""
+        },
+        {
+          "id": "photo-108",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-20.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 10%",
+          "caption": ""
+        },
+        {
+          "id": "photo-109",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-21.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 5%",
+          "caption": ""
+        },
+        {
+          "id": "photo-110",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-22.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 0%",
+          "caption": ""
+        },
+        {
+          "id": "photo-111",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-23.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 10%",
+          "caption": ""
+        },
+        {
+          "id": "photo-112",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-24.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 8%",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "fashion-filmstrip",
+      "name": "Fashion photo strip",
+      "category": "fashion",
+      "layout": "filmstrip",
+      "description": "The continuous portrait strip between the two introduction lines.",
+      "photos": [
+        {
+          "id": "photo-113",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-01.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 25%",
+          "caption": ""
+        },
+        {
+          "id": "photo-114",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-02.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 3%",
+          "caption": ""
+        },
+        {
+          "id": "photo-115",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-03.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 12%",
+          "caption": ""
+        },
+        {
+          "id": "photo-116",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-04.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 0%",
+          "caption": ""
+        },
+        {
+          "id": "photo-117",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-05.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 0%",
+          "caption": ""
+        },
+        {
+          "id": "photo-118",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-06.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 10%",
+          "caption": ""
+        },
+        {
+          "id": "photo-119",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-07.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 35%",
+          "caption": ""
+        },
+        {
+          "id": "photo-120",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-08.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 20%",
+          "caption": ""
+        },
+        {
+          "id": "photo-121",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-09.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 0%",
+          "caption": ""
+        },
+        {
+          "id": "photo-122",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-10.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 0%",
+          "caption": ""
+        },
+        {
+          "id": "photo-123",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-11.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 20%",
+          "caption": ""
+        },
+        {
+          "id": "photo-124",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/matrix-images/matrix-12.jpg",
+          "alt": "Fashion portrait",
+          "position": "center 25%",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "weddings-videos",
+      "name": "Wedding films",
+      "category": "weddings",
+      "layout": "videos",
+      "description": "The curved wedding video carousel.",
+      "photos": [
+        {
+          "id": "weddings-video-1",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/videos/vivaha-wedding-film.mp4?v=web-3",
+          "alt": "The Vivaha Stories wedding film. Press Space to pause or resume.",
+          "caption": "The Vivaha Stories wedding film",
+          "position": "center 50%",
+          "kind": "video"
+        },
+        {
+          "id": "weddings-video-2",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/videos/vivaha-wedding-film-02.mp4?v=seeking-2",
+          "alt": "The Vivaha Stories wedding film 2. Press Space to pause or resume.",
+          "caption": "The Vivaha Stories wedding film 2",
+          "position": "center 50%",
+          "kind": "video"
+        }
+      ]
+    },
+    {
+      "id": "fashion-videos",
+      "name": "Fashion reels",
+      "category": "fashion",
+      "layout": "videos",
+      "description": "Fashion films and portrait reels.",
+      "photos": [
+        {
+          "id": "fashion-video-1",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/reels/indriya.mp4",
+          "alt": "Indriya fashion reel",
+          "caption": "Indriya fashion reel",
+          "position": "center 50%",
+          "kind": "video",
+          "poster": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/reels/indriya.jpg"
+        },
+        {
+          "id": "fashion-video-2",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/reels/naveena-final.mp4",
+          "alt": "Naveena — final fashion reel",
+          "caption": "Naveena — final fashion reel",
+          "position": "center 50%",
+          "kind": "video",
+          "poster": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/reels/naveena-final.jpg"
+        },
+        {
+          "id": "fashion-video-3",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/reels/reel.mp4",
+          "alt": "Fashion reel fashion reel",
+          "caption": "Fashion reel fashion reel",
+          "position": "center 50%",
+          "kind": "video",
+          "poster": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/reels/reel.jpg"
+        },
+        {
+          "id": "fashion-video-4",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/reels/gold.mp4",
+          "alt": "Gold fashion reel",
+          "caption": "Gold fashion reel",
+          "position": "center 50%",
+          "kind": "video",
+          "poster": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/reels/gold.jpg"
+        },
+        {
+          "id": "fashion-video-5",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/reels/c0147.mp4",
+          "alt": "Portrait film fashion reel",
+          "caption": "Portrait film fashion reel",
+          "position": "center 50%",
+          "kind": "video",
+          "poster": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/reels/c0147.jpg"
+        },
+        {
+          "id": "fashion-video-6",
+          "src": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/reels/shubam.mp4",
+          "alt": "Shubam fashion reel",
+          "caption": "Shubam fashion reel",
+          "position": "center 50%",
+          "kind": "video",
+          "poster": "https://vivaha-stories-gallery.heapedkoi32.chatgpt.site/fashion/reels/shubam.jpg"
+        }
+      ]
+    }
+  ]
+}

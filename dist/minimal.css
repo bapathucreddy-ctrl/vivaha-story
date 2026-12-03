@@ -1,0 +1,84 @@
+/* Minimal layer: fewer words, fewer lines, more air. Loaded last; remove this file's <link> to restore the previous look. */
+:root{--bg:#f7f6f2;--ink:#1f1f1c;--muted:#8a877e;--line:rgba(31,31,28,.1);--accent:#1f1f1c}
+body{background:var(--bg);color:var(--ink)}
+
+/* Header: a quiet bar with a plain text link. */
+.site-header{height:84px;background:var(--bg)!important;border-bottom:1px solid transparent;transition:border-color .3s}
+.site-header .brand-home{width:118px}
+.header-enquiry{border:0!important;background:none!important;color:var(--ink)!important;padding:6px 0!important;font-size:9px;letter-spacing:2.2px;border-bottom:1px solid var(--ink)!important;min-height:0}
+.header-enquiry span{display:none}
+.header-enquiry:hover{opacity:.55}
+
+/* Buttons become understated text links. */
+.button,.button-gold,.button-green,.button-light,.button-outline{background:none!important;border:0!important;box-shadow:none!important;color:inherit!important;min-height:0!important;padding:0 0 8px!important;gap:14px!important;border-bottom:1px solid currentColor!important;border-radius:0;transform:none!important}
+.button:hover{opacity:.55}
+.button span{font-size:13px}
+
+/* Eyebrows: smaller, lighter, no ornaments. */
+.eyebrow{font-size:8px;letter-spacing:3px;color:var(--muted)!important}
+.tiny-star,.contact-flower,.ribbon,.photo-stamp,.photo-footnote,.wedding-location,.memory-label,.memory-note,.memory-motion{display:none!important}
+h2{font-weight:400;letter-spacing:-1px}
+h2 em,.manifesto h2 em,.contact h2 em{color:inherit;opacity:.55}
+
+/* Hero: headline, one line, one link — the hanging prints do the talking. */
+.wedding-hero.hero{background:var(--bg);min-height:calc(100svh - 84px);padding-top:30px;padding-bottom:30px}
+.wedding-hero h1{font-weight:400;font-size:clamp(54px,5.4vw,96px);letter-spacing:-2.5px;margin:22px 0 22px}
+.wedding-hero h1 em{opacity:.5;color:inherit}
+.wedding-hero .hero-description{color:var(--muted);margin-bottom:38px}
+.memory-string path{stroke:#b9b3a4;stroke-width:1}
+.memory-print{background:#fff;box-shadow:0 10px 24px rgba(30,28,20,.08)}
+.memory-print img{filter:none}
+.memory-print figcaption{color:var(--muted)}
+.memory-peg{background:#d9d3c5;box-shadow:none;width:7px;left:calc(50% - 3.5px)}
+.memory-peg:after{display:none}
+
+/* Portfolio: just the photographs and their names. */
+.section-pad{padding:140px 8.5%}
+.section-heading{margin-bottom:70px}
+.section-description{color:var(--muted)}
+.portfolio-toolbar,.photo-moods{display:none!important}
+.portfolio-grid{gap:70px 32px}
+.portfolio-card:nth-child(3n+2){margin-top:0}
+.portfolio-card .image-wrap{background:#ecebe6}
+.portfolio-card:hover img{transform:scale(1.02);filter:none}
+.portfolio-card .card-meta{margin-top:18px}
+.load-more{margin-top:70px}
+
+/* Manifesto: let the photograph breathe; lighter veil. */
+.manifesto{height:min(760px,90svh)}
+.manifesto-shade{background:rgba(0,0,0,.32)!important}
+.manifesto .eyebrow{color:#ffffffb3!important}
+
+/* About: image and words, nothing else. */
+.about{background:var(--bg)!important;padding-top:140px;padding-bottom:140px}
+.about-visual img{filter:grayscale(1)}
+
+/* Process and FAQ: hairlines only. */
+.steps{gap:70px}
+.steps article{border-top:0;padding-top:0}
+.steps article>span{color:var(--muted)!important;font-style:normal;font-size:13px;font-family:var(--sans);letter-spacing:2px}
+.steps h3{font-weight:400}
+.faq,.faq details{border-color:var(--line)!important}
+summary span{color:var(--muted)!important}
+
+/* Contact: no frame, no gradient. */
+.contact{background:var(--bg)!important;color:var(--ink)!important;padding-top:170px;padding-bottom:170px}
+.contact:before,.contact:after{display:none}
+.contact h2{font-weight:400}
+.contact-email{color:var(--muted)}
+
+/* Footer: one calm line of information. */
+.footer{background:var(--bg)!important;border-top:1px solid var(--line);color:var(--ink)!important}
+.footer .brand-home{width:120px}
+.footer-middle span{font-size:18px}
+.footer-bottom{color:var(--muted)}
+
+@media(max-width:700px){
+  .site-header{height:68px}
+  .site-header .brand-home{width:96px}
+  .header-enquiry{max-width:none!important;padding:6px 0!important;font-size:8px!important}
+  .section-pad{padding:90px 24px}
+  .wedding-hero.hero{min-height:0;padding:36px 24px 40px;gap:40px}
+  .portfolio-grid{gap:48px}
+  .contact{padding-top:110px;padding-bottom:110px}
+}

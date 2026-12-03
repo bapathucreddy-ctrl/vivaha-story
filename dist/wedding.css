@@ -1,0 +1,44 @@
+/* A keepsake wall for the wedding opening. Scoped to this page's new hero. */
+.wedding-hero.hero{display:grid;grid-template-columns:44% 56%;align-items:center;gap:0;height:auto;min-height:calc(100svh - 108px);max-height:none;padding:52px 5.5% 54px;overflow:hidden;isolation:isolate;clip-path:none;background:#f4f1eb}
+.wedding-hero.hero:after{display:none}
+.wedding-hero .hero-copy{position:relative;inset:auto;padding:0 24px 0 0;max-width:none;z-index:1}
+.wedding-hero .hero-copy .eyebrow{font-size:9px;letter-spacing:2.5px}
+.wedding-hero h1{font-size:clamp(60px,6.2vw,108px);line-height:1.02;letter-spacing:-3px;margin:30px 0 26px}
+.wedding-hero .hero-description{font-size:13px;line-height:1.9;margin:0 0 30px}
+.wedding-hero .button{gap:35px;min-height:54px}
+.wedding-location{font:8px/1.8 var(--sans);letter-spacing:1.8px;color:var(--muted);margin-top:44px}
+.memory-wall{position:relative;width:100%;padding:14px 0 0;align-self:center}
+.memory-label{text-align:center;font:8px/1.8 var(--sans);letter-spacing:3px;color:#777e64;margin-bottom:14px}
+.memory-line{position:relative;display:flex;align-items:flex-start;justify-content:center;gap:5%;padding:46px 5% 22px}
+.memory-string{position:absolute;top:0;left:-3%;width:106%;height:65px;overflow:visible;pointer-events:none}
+.memory-string path{fill:none;stroke:#a69675;stroke-width:1.2;vector-effect:non-scaling-stroke}
+.memory-print{--tilt:-8deg;--lift:-8px;position:relative;flex:0 0 27%;margin:0;background:#fffdf7;padding:7px 7px 0;box-shadow:2px 8px 15px #4f452c20,0 0 0 1px #d6d0c94d;transform:rotate(var(--tilt));transform-origin:50% 0;animation:memory-sway 7s ease-in-out infinite alternate;transition:box-shadow .25s}
+.memory-print:nth-of-type(2){--tilt:5deg;--lift:5px;margin-top:14px;animation-delay:-3s}
+.memory-print:nth-of-type(3){--tilt:-5deg;--lift:-4px;animation-delay:-5s}
+.memory-print img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;filter:saturate(.85)}
+.memory-print figcaption{font:italic clamp(11px,1.1vw,17px)/1.3 var(--serif);color:#77745f;text-align:center;padding:12px 0 14px;white-space:nowrap}
+.memory-peg{position:absolute;z-index:2;left:calc(50% - 5px);top:-24px;width:10px;height:34px;border-radius:1px;background:linear-gradient(90deg,#ac8961,#d9bf99 38%,#c7a77f 55%,#e0c7a1 70%,#b99870);box-shadow:1px 2px 3px #4b382e30;transform:rotate(3deg)}
+.memory-peg:after{content:'';position:absolute;top:17px;left:1px;width:8px;border-top:2px solid #8d826d}
+.memory-line-second{margin-top:6px;gap:10%;padding-top:43px;padding-bottom:28px}
+.memory-line-second .memory-print{flex-basis:29%;--tilt:6deg}
+.memory-line-second .memory-print:nth-of-type(2){--tilt:-7deg;margin-top:3px}
+.memory-line-second .memory-string{height:55px}
+.memory-note{text-align:center;font:20px/1.4 var(--serif);color:#737b60;margin:5px 0 12px}
+.memory-note em{color:var(--ink)}
+.memory-motion{display:block;margin:0 auto;padding:8px 12px;background:transparent;color:var(--muted);font:8px/1.5 var(--sans);letter-spacing:1px;border-bottom:1px solid var(--line)}
+.memory-motion span{margin-left:8px}
+.memories-paused .memory-print,.cinema-paused .memory-print{animation-play-state:paused}
+@keyframes memory-sway{from{transform:rotate(var(--tilt))}to{transform:rotate(calc(var(--tilt) + 2deg))}}
+@media(min-width:1600px){.wedding-hero.hero{padding-inline:max(5.5%,calc((100vw - 1600px)/2));}.memory-wall{max-width:800px;margin-inline:auto}}
+@media(max-width:1000px) and (min-width:701px){.wedding-hero.hero{padding-inline:4%;grid-template-columns:43% 57%}.wedding-hero h1{font-size:60px;letter-spacing:-2px}.wedding-hero .hero-copy .eyebrow{font-size:8px;letter-spacing:1.3px}.wedding-hero .button{gap:16px;padding-inline:16px}.memory-print{padding:5px 5px 0}.memory-print figcaption{font-size:11px}}
+@media(max-width:700px){.wedding-hero.hero{display:flex;flex-direction:column;min-height:0;padding:48px 24px 30px;gap:45px}.wedding-hero .hero-copy{position:relative;inset:auto;padding:0;width:100%}.wedding-hero h1{font-size:clamp(57px,12vw,82px);letter-spacing:-2px;margin:22px 0}.wedding-hero .hero-description{font-size:12px;margin:0 0 24px}.wedding-location{margin-top:26px;font-size:7px}.memory-wall{max-width:520px;padding:0}.memory-label{font-size:7px;letter-spacing:2px;margin-bottom:6px}.memory-line{gap:5%;padding:40px 3% 18px}.memory-print{flex-basis:28%;padding:5px 5px 0}.memory-print figcaption{font-size:11px;padding:9px 0 12px}.memory-line-second{margin-top:10px;padding-top:42px;gap:12%;padding-bottom:24px}.memory-line-second .memory-print{flex-basis:31%}.memory-note{font-size:19px}.memory-peg{width:8px;height:28px;top:-20px}.memory-peg:after{top:14px;width:6px}}
+@media(prefers-reduced-motion:reduce){.memory-print{animation:none}.memory-motion{display:none}}
+/* Clickable prints: a gentle lift on hover, a clear ring for keyboard users. */
+.memory-print[data-album]{cursor:pointer;transition:box-shadow .35s,filter .35s}
+.memory-print[data-album] img{transition:filter .35s}
+.memory-print[data-album]:hover,.memory-print[data-album]:focus-visible{box-shadow:4px 16px 28px #4f452c38,0 0 0 1px #d6d0c980;z-index:3}
+.memory-print[data-album]:hover img,.memory-print[data-album]:focus-visible img{filter:saturate(1)}
+.memory-print[data-album]:focus-visible{outline:2px solid #777e64;outline-offset:4px}
+.memory-print[data-album]:after{content:'View album ↗';position:absolute;left:50%;bottom:44px;transform:translate(-50%,6px);padding:6px 10px;background:#fffdf7e6;color:#4d5340;font:8px/1 var(--sans);letter-spacing:1.6px;text-transform:uppercase;white-space:nowrap;opacity:0;transition:opacity .3s,transform .3s;pointer-events:none}
+.memory-print[data-album]:hover:after,.memory-print[data-album]:focus-visible:after{opacity:1;transform:translate(-50%,0)}
+@media(pointer:fine){.memory-print[data-album]:hover:after{display:none}}

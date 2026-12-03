@@ -1,0 +1,142 @@
+/* Royal Noir. Remove this stylesheet and royal.js to return to the base design. */
+:root {
+  color-scheme: dark;
+  --green: #641c30;
+  --green-deep: #100b0e;
+  --cream: #0c0a0b;
+  --paper: #151013;
+  --ink: #eee5d8;
+  --muted: #b2a49e;
+  --gold: #c7a578;
+  --line: #c7a57838;
+}
+body { background: #0c0a0b; }
+::selection { background: var(--gold); color: #100b0e; }
+.site-header { background: #090809; color: var(--ink); border-color: var(--line); height: 100px; }
+.wordmark { color: #e2c8a4; }
+.desktop-nav { gap: 42px; }
+.desktop-nav a { color: #c6b9ad; font-size: 9px; letter-spacing: 2.3px; }
+.header-enquiry { border: 1px solid #a77a534d; background: transparent; color: #dfc49f; padding: 13px 20px; }
+.header-enquiry:hover { background: var(--green); border-color: var(--green); }
+.hero { background: #090809; color: var(--ink); height: calc(100svh - 100px); min-height: 690px; clip-path: inset(0); }
+.hero-images { width: 67%; background: #160d10; transform: translate3d(0,var(--hero-drift,0px),0) scale(1.04); }
+.hero-image { object-position: center 35%; filter: saturate(.7) contrast(1.08); transform: none; transition: opacity 1.8s ease; }
+/* This portrait has substantial headroom; frame the bride rather than the doorway. */
+.hero-image:first-child { object-position: 72% 82%; }
+.hero-image.active { animation: royal-portrait 10s linear both; }
+.hero-shade { background: linear-gradient(90deg,#090809 5%,#090809f5 23%,#160b10ad 43%,#210b1330 72%),linear-gradient(0deg,#090809ed,transparent 35%); }
+.hero:after { content: ''; position: absolute; inset: 24px; border: 1px solid #c7a57825; pointer-events: none; z-index: 2; }
+.hero-copy { padding-top: 10vh; max-width: 880px; }
+.hero-copy .eyebrow { color: #d4b48b; letter-spacing: 3.4px; }
+.tiny-star { display: inline-block; }
+.hero h1 { font-size: clamp(78px,7.6vw,124px); line-height: .96; letter-spacing: -3.6px; margin-top: 26px; }
+.hero h1 em { color: #ddbd95; }
+.hero-description { color: #c8bcb0; font-size: 12px; line-height: 2; }
+.hero-edition { position: absolute; top: 34px; right: 48px; font-size: 8px; letter-spacing: 2.4px; color: #e4c9a4; }
+.hero-side-note { color: #d4b48b; right: 38px; font-size: 7px; }
+.hero-photo-title { color: #ead7be; right: 8%; }
+.hero-bottom { z-index: 3; }
+.slide-controls button { color: var(--ink); }
+.button-gold { background: var(--green); border: 1px solid #a24a5b; color: #f0e1d1; }
+.button-gold:hover { background: #81263e; border-color: var(--gold); }
+.button-green { color: var(--ink); }
+.button-green:hover { background: #81263e; }
+.button-light { background: #d1b28a; color: #160c10; }
+.button-outline { color: var(--ink); }
+.button-outline:hover { color: var(--ink); }
+.button span, .text-link span { transition: transform .35s; }
+.button:hover span, .text-link:hover span { transform: translate(3px,-3px); }
+h2 em { color: var(--gold); }
+.intro { background: radial-gradient(ellipse at 50% 100%,#30101c55,transparent 70%),#0c0a0b; padding-top: 120px; padding-bottom: 120px; }
+.intro .eyebrow { color: var(--gold); }
+.intro-bottom p { color: var(--muted); }
+.ornament { color: var(--gold); }
+.stories { background: radial-gradient(ellipse at 100% 0,#6a1b3055,transparent 65%),#210c14; color: var(--ink); border-block: 1px solid var(--line); }
+.story-note { color: #cdbdad; }
+.image-wrap { border: 1px solid #c7a57824; }
+.story-card .image-wrap img { filter: saturate(.8); }
+.story-card:hover .image-wrap img { filter: saturate(1); transform: scale(1.055); }
+.story-caption h3, .card-meta h3 { color: var(--ink); }
+.round-arrow { border-color: #c7a57865; color: var(--gold); }
+.story-card:hover .round-arrow { color: #160c10; }
+.ribbon { background: #170c11; color: #c7a578a8; border-bottom: 1px solid var(--line); padding-block: 24px; }
+.ribbon div { animation-duration: 32s; }
+.portfolio { background: #0c0a0b; }
+.portfolio-card .image-wrap { transform-origin: center; backface-visibility: hidden; }
+.portfolio-card .image-wrap.is-flipping { will-change: transform; box-shadow: 0 20px 45px #0007; }
+.section-heading .eyebrow { color: #c7a578; }
+.filters button { color: #b3a39a; }
+.filters button.selected { color: #e3c59b; }
+.filters button:after { background: var(--gold); }
+.shuffle-button { background: #3b1422; border: 1px solid var(--line); color: var(--ink); }
+.shuffle-button:hover { background: #641c30; }
+.photo-moods button { color: #b3a39a; }
+.photo-moods button:hover,.photo-moods button.mood-selected { color: #e3c59b; }
+.card-meta>span { color: var(--gold); }
+.manifesto-shade { background: linear-gradient(90deg,#160910ab,#16091055),linear-gradient(0deg,#090809cc,transparent); }
+.manifesto { color: #f0e6d8; }
+.manifesto>img { transform: scale(1.06); }
+.about { background: #100c0f; }
+.photo-stamp { background: #310f1d; color: #e4c9a4; border-color: #a78258; }
+.about-signature { color: var(--gold); }
+.experience { background: #180d13; border-block: 1px solid var(--line); }
+.steps article>span, summary span { color: var(--gold); }
+.contact { background: radial-gradient(ellipse at 50% 40%,#5b192d 0,#2d0d1a 50%,#170b11 100%); color: var(--ink); }
+.contact:before,.contact:after { content: ''; position: absolute; inset: 25px; border: 1px solid #c7a57830; pointer-events: none; }
+.contact:after { inset: 32px; border-color: #c7a57814; }
+.contact-flower { color: var(--gold); }
+.footer { background: #090809; border-top: 1px solid var(--line); }
+.cursor-hint { color: #160c10; border: 1px solid #edcf9c; }
+.gallery-dialog { background: #0c090b; color: var(--ink); }
+.enquiry-dialog { background: #1c1016; color: var(--ink); border: 1px solid #c7a57860; }
+.enquiry-intro .eyebrow { color: var(--gold); }
+dialog::backdrop { background: #060406de; }
+input, select, textarea { color: var(--ink); }
+select option { background: #1c1016; }
+input:focus,select:focus,textarea:focus { border-color: var(--gold); }
+input::placeholder,textarea::placeholder { color: #b09b9e; }
+.skip-link { background: #1c1016; color: var(--ink); }
+.mobile-menu { background: #1c0d14; color: var(--ink); }
+
+/* A slow entrance and portrait drift; the existing slideshow controls pause both. */
+@keyframes royal-portrait { from { transform: scale(1.06); } to { transform: scale(1.005); } }
+@keyframes royal-enter { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+@keyframes royal-breathe { 50% { transform: rotate(90deg); opacity: .55; } }
+.hero-copy>* { animation: royal-enter 1.2s cubic-bezier(.2,.7,.2,1) both; }
+.hero-copy h1 { animation-delay: .15s; }
+.hero-copy .hero-description { animation-delay: .3s; }
+.hero-copy .button { animation-delay: .45s; }
+.tiny-star,.contact-flower { animation: royal-breathe 18s ease-in-out infinite; }
+.motion-ready .reveal { transform: translateY(38px); transition: opacity 1.1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1); }
+.motion-ready .reveal.visible { transform: none; }
+.cinema-paused .hero-image, .cinema-paused .ribbon div,
+.cinema-paused .tiny-star, .cinema-paused .contact-flower { animation-play-state: paused !important; }
+@media(min-width:701px) { .story-grid { gap: 9%; } .story-right { padding-top: 90px; } }
+@media(max-width:1050px) {
+  .hero h1 { font-size: clamp(76px,9vw,100px); }
+  .hero-shade { background: linear-gradient(90deg,#090809f5,#11080dc2 38%,#210b1330 80%),linear-gradient(0deg,#090809ed,transparent 40%); }
+}
+@media(max-width:700px) {
+  .site-header { height: 90px; background: #090809; }
+  .hero { height: calc(100svh - 90px); min-height: 660px; }
+  .hero-images { width: 100%; }
+  .hero-image { object-position: 58% 30%; }
+  .hero-image:first-child { object-position: 75% 72%; }
+  .hero-shade { background: linear-gradient(90deg,#090809ad,#210b1330),linear-gradient(0deg,#090809f5 3%,#1c0a159e 48%,#09080940); }
+  .hero:after { inset: 14px; }
+  .hero-copy { padding: 115px 25px 150px; }
+  .hero h1 { font-size: clamp(57px,12vw,82px); letter-spacing: -2px; }
+  .hero-copy .eyebrow { font-size: 8px; letter-spacing: 2px; }
+  .hero-edition { top: 30px; left: 26px; right: auto; font-size: 7px; }
+  .hero-bottom { left: 26px; right: 26px; bottom: 30px; }
+  .hero-photo-title { bottom: 91px; right: 26px; font-size: 15px; }
+  .intro { padding-block: 85px; }
+  .contact:before { inset: 15px; }
+  .contact:after { inset: 21px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .hero-images { transform: none; }
+  .hero-image.active,.hero-copy>*,.tiny-star,.contact-flower { animation: none; }
+  .hero-image { transform: none; }
+  .motion-ready .reveal { transform: none; opacity: 1; transition: none; }
+}
